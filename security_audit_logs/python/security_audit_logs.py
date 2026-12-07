@@ -44,7 +44,7 @@ def fetch_security_audit_logs(access_token, base_url):
 
 
 def write_security_logs_to_csv(data):
-    with open("security_logs.csv", "a", newline="") as csvfile:
+    with open("security_logs.csv", "a", encoding="utf-8", newline="") as csvfile:
         fieldnames = [
             "timestamp",
             "event_id",
